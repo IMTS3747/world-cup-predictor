@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA World Cup 2026 Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FIFA World Cup 2026 Predictor</h1>
+    </header>
+
+    <div class="instructions">
+        <strong>How to Play:</strong><br>
+        1. ⚽ <strong>Drag & Drop</strong> teams in each group up or down to set your stage rankings (Top = 1st
+        place).<br>
+        2. 🔢 Select exactly <strong>8 best third-placed teams</strong> in Section 2.<br>
+        3. 🏆 Click on your winning teams directly inside the <strong>Knockout Bracket</strong> to advance them down the
+        path!
+    </div>
+
+    <div class="section-title">1. Group Stage (Drag teams up/down to reorder)</div>
+    <div class="groups-grid" id="groups-container"></div>
+
+    <div class="section-title">2. Select the 8 Best 3rd-Placed Teams</div>
+    <div class="third-place-container">
+        <div class="third-teams-flex" id="third-pills-container"></div>
+    </div>
+
+    <div class="section-title">3. Knockout Bracket Paths</div>
+
+    <div class="bracket-wrapper">
+        <svg class="svg-canvas" id="bracket-edges"></svg>
+
+        <div class="bracket-container">
+            <div class="bracket-column">
+                <div class="column-header">Round of 32</div>
+                <div class="match-list" id="r32-list"></div>
+            </div>
+
+            <div class="bracket-column">
+                <div class="column-header">Round of 16</div>
+                <div class="match-list" id="r16-list"></div>
+            </div>
+
+            <div class="bracket-column">
+                <div class="column-header">Quarter-finals</div>
+                <div class="match-list" id="qf-list"></div>
+            </div>
+
+            <div class="bracket-column">
+                <div class="column-header">Semi-finals</div>
+                <div class="match-list" id="sf-list"></div>
+            </div>
+
+            <div class="bracket-column special-finals">
+                <div>
+                    <div class="column-header" style="color:#facc15;">World Cup Final</div>
+                    <div class="matchup-box" id="match-M104"></div>
+                </div>
+
+                <div>
+                    <div class="column-header">3rd Place Playoff</div>
+                    <div class="matchup-box" id="match-M103"></div>
+                </div>
+
+                <div class="champion-box">
+                    <div style="font-size: 0.8rem; font-weight: bold; text-transform: uppercase; letter-spacing:1px;">🏆
+                        CHAMPION 🏆</div>
+                    <div id="champion-display" style="font-size: 1.6rem; font-weight: 900; margin-top: 5px;">???</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
